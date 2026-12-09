@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Screenshot",
+    "description": "Captures the whole desktop with a native, WeChat-style full-screen selector outside the Harness window. Open the + menu (添加) left of the composer and pick the last row of the 命令 group, Screenshot; the screen freezes, drag a region, resize it with its eight handles or move it, annotate with rectangle, ellipse, arrow, pen, text, mosaic or numbered callouts in four colours, then confirm, copy, save, or cancel. Enter confirms, Esc cancels, double-click confirms, Ctrl+Z/Y undo and redo, and arrow keys nudge the selection. General Settings carries a 截图时隐藏本窗口 switch, on by default, which minimizes the Harness window during a capture so it never appears in the shot; the window always returns. Capture runs in a local Windows PowerShell helper and frames never leave this machine. The selector covers every monitor, scales with display DPI, and needs Windows.",
+    "detail": "docs/DETAIL.md"
+  }
+}

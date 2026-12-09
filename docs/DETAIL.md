@@ -1,0 +1,1 @@
+![A frozen desktop with a dark veil outside a green selection that has eight white handles, a size badge above it, red and green and blue annotations inside, and the white tool row below](preview.svg)

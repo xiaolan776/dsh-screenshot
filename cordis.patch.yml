@@ -1,0 +1,6 @@
+# dsh-screenshot bundle patch: one Host row.
+# The Host half imports only node:* builtins, so this bundle activates through
+# HMR without restarting the Harness.
+- insert:
+    - id: dsh-screenshot
+      name: '@local/dsh-screenshot'
