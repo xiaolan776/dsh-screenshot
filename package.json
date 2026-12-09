@@ -2,6 +2,7 @@
   "name": "@local/dsh-screenshot",
   "version": "1.0.0",
   "private": true,
+  "license": "MIT",
   "description": "Screenshot for the DeepSeek Harness composer: capture a screen region and drop it into the input box.",
   "type": "module",
   "exports": {

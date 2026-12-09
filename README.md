@@ -49,3 +49,8 @@ the Harness window.
 
 Turning the plugin off removes the menu row, the settings switch, and the
 helper.
+
+## License
+
+MIT — see [LICENSE](LICENSE). The icon in `icon.svg` and the detail preview in
+`docs/preview.svg` are part of this project and carry the same license.
